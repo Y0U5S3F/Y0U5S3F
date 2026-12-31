@@ -6,7 +6,8 @@
   <img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGVxcGE5azN6YnZubmxpZDI2eGp3bW9zNzVlbW0yOXlkYTZzYXJncCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MuahUV0BEfitsFnUex/giphy.gif" width="250px">
 </picture>
 
-- Software Engineering Student
+- Software Engineering Graduate
+- Communication Engineering Student @UniCT
 - Continually growing my skills
 
 	
